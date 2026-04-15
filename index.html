@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Treino Fitness</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #111;
+      color: #fff;
+    }
+
+    header {
+      background: #e63946;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .card {
+      background: #1d1d1d;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      background: #333;
+    }
+
+    button {
+      background: #e63946;
+      border: none;
+      padding: 10px;
+      color: white;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background: #ff4d5a;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  💪 Treino Fitness
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Peito</h2>
+    <p>Supino reto, supino inclinado, crucifixo</p>
+    <button onclick="mostrar('peito')">Ver treino</button>
+    <div id="peito" class="hidden">
+      <p>🏋️ Supino reto - 4x10</p>
+      <p>🏋️ Supino inclinado - 3x12</p>
+      <p>🏋️ Crucifixo - 3x12</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Costas</h2>
+    <p>Puxada, remada, levantamento</p>
+    <button onclick="mostrar('costas')">Ver treino</button>
+    <div id="costas" class="hidden">
+      <p>🏋️ Puxada alta - 4x10</p>
+      <p>🏋️ Remada curvada - 3x12</p>
+      <p>🏋️ Levantamento terra - 3x8</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Pernas</h2>
+    <p>Agachamento, leg press</p>
+    <button onclick="mostrar('pernas')">Ver treino</button>
+    <div id="pernas" class="hidden">
+      <p>🏋️ Agachamento - 4x10</p>
+      <p>🏋️ Leg press - 3x12</p>
+      <p>🏋️ Extensora - 3x12</p>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  function mostrar(id) {
+    let elemento = document.getElementById(id);
+    elemento.classList.toggle("hidden");
+  }
+</script>
+
+</body>
+</html>
